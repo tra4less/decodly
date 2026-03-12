@@ -1,0 +1,76 @@
+<svg width="1400" height="560" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ec4899"/>
+      <stop offset="50%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="560" fill="url(#bg)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="100" cy="100" r="200" fill="#ec4899" opacity="0.1"/>
+  <circle cx="1300" cy="460" r="250" fill="#3b82f6" opacity="0.1"/>
+
+  <!-- Logo area -->
+  <g transform="translate(150, 180)">
+    <!-- Icon background -->
+    <rect x="0" y="0" width="180" height="180" rx="40" fill="url(#accent)"/>
+    <!-- Decode symbol -->
+    <text x="90" y="125" font-family="monospace" font-size="100" fill="white" text-anchor="middle" font-weight="bold">{}</text>
+  </g>
+
+  <!-- Title -->
+  <text x="400" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="96" fill="white" font-weight="bold">Decodly</text>
+
+  <!-- Tagline -->
+  <text x="400" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="32" fill="#94a3b8">Inline Decoder for Developers</text>
+
+  <!-- Format badges -->
+  <g transform="translate(400, 360)">
+    <rect x="0" y="0" width="80" height="36" rx="8" fill="#ec4899"/>
+    <text x="40" y="25" font-family="system-ui" font-size="16" fill="white" text-anchor="middle" font-weight="600">JWT</text>
+
+    <rect x="95" y="0" width="100" height="36" rx="8" fill="#8b5cf6"/>
+    <text x="145" y="25" font-family="system-ui" font-size="16" fill="white" text-anchor="middle" font-weight="600">Timestamp</text>
+
+    <rect x="210" y="0" width="90" height="36" rx="8" fill="#3b82f6"/>
+    <text x="255" y="25" font-family="system-ui" font-size="16" fill="white" text-anchor="middle" font-weight="600">Base64</text>
+
+    <rect x="315" y="0" width="70" height="36" rx="8" fill="#10b981"/>
+    <text x="350" y="25" font-family="system-ui" font-size="16" fill="white" text-anchor="middle" font-weight="600">Hex</text>
+
+    <rect x="400" y="0" width="70" height="36" rx="8" fill="#f59e0b"/>
+    <text x="435" y="25" font-family="system-ui" font-size="16" fill="white" text-anchor="middle" font-weight="600">URL</text>
+
+    <rect x="485" y="0" width="100" height="36" rx="8" fill="#06b6d4"/>
+    <text x="535" y="25" font-family="system-ui" font-size="16" fill="white" text-anchor="middle" font-weight="600">Unicode</text>
+
+    <rect x="600" y="0" width="80" height="36" rx="8" fill="#ef4444"/>
+    <text x="640" y="25" font-family="system-ui" font-size="16" fill="white" text-anchor="middle" font-weight="600">HTML</text>
+  </g>
+
+  <!-- Code preview decoration -->
+  <g transform="translate(950, 140)">
+    <rect x="0" y="0" width="380" height="280" rx="12" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+    <!-- Window dots -->
+    <circle cx="25" cy="20" r="6" fill="#ef4444"/>
+    <circle cx="45" cy="20" r="6" fill="#f59e0b"/>
+    <circle cx="65" cy="20" r="6" fill="#10b981"/>
+    <!-- Code lines -->
+    <text x="20" y="70" font-family="monospace" font-size="14" fill="#64748b">eyJhbGciOiJIUzI1NiJ9...</text>
+    <text x="20" y="95" font-family="monospace" font-size="14" fill="#ec4899">↳ JWT alg: HS256 | exp: 2d ago</text>
+    <text x="20" y="135" font-family="monospace" font-size="14" fill="#64748b">1710288000</text>
+    <text x="20" y="160" font-family="monospace" font-size="14" fill="#8b5cf6">↳ Time 2024-03-13 00:00:00</text>
+    <text x="20" y="200" font-family="monospace" font-size="14" fill="#64748b">%E4%B8%AD%E6%96%87</text>
+    <text x="20" y="225" font-family="monospace" font-size="14" fill="#f59e0b">↳ URL 中文</text>
+    <text x="20" y="265" font-family="monospace" font-size="14" fill="#64748b">\u0048\u0065\u006c\u006c\u006f</text>
+    <text x="20" y="290" font-family="monospace" font-size="14" fill="#06b6d4">↳ Unicode Hello</text>
+  </g>
+</svg>

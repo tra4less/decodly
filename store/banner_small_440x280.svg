@@ -1,0 +1,58 @@
+<svg width="440" height="280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ec4899"/>
+      <stop offset="50%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="440" height="280" fill="url(#bg)"/>
+
+  <!-- Decorative -->
+  <circle cx="400" cy="240" r="120" fill="#3b82f6" opacity="0.1"/>
+
+  <!-- Icon -->
+  <g transform="translate(40, 60)">
+    <rect x="0" y="0" width="80" height="80" rx="18" fill="url(#accent)"/>
+    <text x="40" y="58" font-family="monospace" font-size="44" fill="white" text-anchor="middle" font-weight="bold">{}</text>
+  </g>
+
+  <!-- Title -->
+  <text x="145" y="95" font-family="system-ui, -apple-system, sans-serif" font-size="42" fill="white" font-weight="bold">Decodly</text>
+
+  <!-- Tagline -->
+  <text x="145" y="125" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#94a3b8">Inline Decoder for Developers</text>
+
+  <!-- Format badges -->
+  <g transform="translate(40, 180)">
+    <rect x="0" y="0" width="50" height="24" rx="6" fill="#ec4899"/>
+    <text x="25" y="17" font-family="system-ui" font-size="11" fill="white" text-anchor="middle" font-weight="600">JWT</text>
+
+    <rect x="58" y="0" width="65" height="24" rx="6" fill="#8b5cf6"/>
+    <text x="90" y="17" font-family="system-ui" font-size="11" fill="white" text-anchor="middle" font-weight="600">Timestamp</text>
+
+    <rect x="131" y="0" width="55" height="24" rx="6" fill="#3b82f6"/>
+    <text x="158" y="17" font-family="system-ui" font-size="11" fill="white" text-anchor="middle" font-weight="600">Base64</text>
+
+    <rect x="194" y="0" width="45" height="24" rx="6" fill="#10b981"/>
+    <text x="216" y="17" font-family="system-ui" font-size="11" fill="white" text-anchor="middle" font-weight="600">Hex</text>
+
+    <rect x="247" y="0" width="45" height="24" rx="6" fill="#f59e0b"/>
+    <text x="269" y="17" font-family="system-ui" font-size="11" fill="white" text-anchor="middle" font-weight="600">URL</text>
+
+    <rect x="300" y="0" width="60" height="24" rx="6" fill="#06b6d4"/>
+    <text x="330" y="17" font-family="system-ui" font-size="11" fill="white" text-anchor="middle" font-weight="600">Unicode</text>
+  </g>
+
+  <!-- Second row -->
+  <g transform="translate(40, 215)">
+    <rect x="0" y="0" width="50" height="24" rx="6" fill="#ef4444"/>
+    <text x="25" y="17" font-family="system-ui" font-size="11" fill="white" text-anchor="middle" font-weight="600">HTML</text>
+  </g>
+</svg>
